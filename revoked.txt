@@ -1,0 +1,1 @@
+# Turned-off Inbox Agent licenses. One license number per line (for example L1A2B3C4D). Numbers only - never names or emails.
